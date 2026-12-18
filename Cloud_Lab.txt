@@ -1,2 +1,3 @@
 Cloud Computing is the delivery of Cloud Services.
 Such as storage, servers and software over the internet.
+Example: Collab Google, Google drive and Github.
